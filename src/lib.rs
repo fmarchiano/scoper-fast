@@ -1,0 +1,9 @@
+pub mod io;
+pub mod grouping;
+pub mod distance;
+pub mod kde;
+pub mod kernel;
+pub mod eigen;
+pub mod kmeans;
+pub mod hclust;
+pub mod spectral;
